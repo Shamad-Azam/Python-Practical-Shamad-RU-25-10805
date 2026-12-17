@@ -1,0 +1,20 @@
+2026-12-17 18:36:09 INFO Server started successfully
+2026-12-17 18:36:09 INFO User login successful
+2026-12-17 18:36:09 WARNING High memory usage detected
+2026-12-17 18:36:09 ERROR Database connection failed
+2026-12-17 18:36:09 INFO Server running normally
+2026-12-17 18:36:09 INFO User logout successful
+2026-12-17 18:36:09 WARNING Disk space is getting low
+2026-12-17 18:36:09 ERROR File not found
+2026-12-17 18:36:09 INFO Backup completed successfully
+2026-12-17 18:36:09 INFO New user registered
+2026-12-17 18:36:09 WARNING Network speed is low
+2026-12-17 18:36:09 ERROR Server connection lost
+2026-12-17 18:36:09 INFO System update completed
+2026-12-17 18:36:09 INFO User login successful
+2026-12-17 18:36:09 WARNING CPU usage is high
+2026-12-17 18:36:09 ERROR Database error occurred
+2026-12-17 18:36:09 INFO Application started
+2026-12-17 18:36:09 INFO Backup started
+2026-12-17 18:36:09 WARNING Storage space is low
+2026-12-17 18:36:09 ERROR Application stopped
